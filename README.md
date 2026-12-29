@@ -1,12 +1,18 @@
-# Réseaux Cisco — L3 info
+# Projets réseaux – Evrard Kibangou
 
-Collection de topologies Cisco Packet Tracer et d’énoncés de travaux dirigés.
+Étudiant en Licence 3 Informatique à l'Université Nangui Abrogoua (Abidjan).
 
-## Projets
+Topologies Cisco Packet Tracer réalisées à partir des travaux dirigés du cours de Réseaux informatiques (sujets de M. Yves Adou).
 
-- [TD01 — Prise en main du premier LAN](projet-premier-reseau/)
-- [TD02 — Ethernet, commutation et ARP](projet-commutation-arp/)
-- [TD03 — VLAN, trunks, STP et EtherChannel](projet-vlan/)
-- [TD06 — Inter-VLAN et relais DHCP](projet-inter-vlan-dhcp/)
+| Projet | Sujet |
+|---|---|
+| [TD 1](projet-premier-reseau/) | Premier réseau et encapsulation |
+| [TD 2](projet-commutation-arp/) | Ethernet, commutation et ARP |
+| [TD 3](projet-vlan/) | VLAN, trunks, Spanning Tree et EtherChannel |
+| [TD 6](projet-inter-vlan-dhcp/) | Routage inter-VLAN, DHCP et relais |
 
-Chaque dossier contient la topologie Packet Tracer, son énoncé PDF et un README.
+Chaque dossier contient la topologie, une capture et une explication.
+
+## Contact
+
+kibangouevrad@gmail.com
